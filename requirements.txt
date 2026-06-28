@@ -4,4 +4,4 @@ python-dotenv>=1.0.0
 deep-translator>=1.11.0
 gTTS>=2.5.0
 SpeechRecognition>=3.14.0
-pyttsx3>=2.98.0
+pyttsx3>=2.99
